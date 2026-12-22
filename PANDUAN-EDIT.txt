@@ -1,0 +1,50 @@
+HAPPY BIRTHDAY BUBUBB — Sweet 16
+================================
+
+CARA MEMBUKA
+1. Ekstrak seluruh isi ZIP ke satu folder.
+2. Klik dua kali index.html (disarankan Google Chrome atau Microsoft Edge).
+3. Semua foto, video, dekorasi dan musik tersedia secara offline.
+
+CARA MENGEDIT SELURUH TEKS
+1. Buka folder hasil ekstrak di Visual Studio Code.
+2. Buka texts.js.
+3. Pilih bagian yang ingin diubah:
+   01 — cover: judul sampul, nama, Sweet 16, tombol, musik
+   02 — scrapbook: 4 judul, 4 ucapan, caption dan deskripsi 14 foto
+   03 — kue: judul, sebelum/sesudah tiup lilin, tombol
+   04 — video: judul dan caption 4 klip sesuai urutan di website
+   05 — surat: amplop, judul, isi, pengirim dan ucapan setelah peluk
+   06 — navigasi: nama tab dan halaman
+   07 — kontrol: label tombol dan pesan sistem
+4. Ubah tulisan di dalam tanda kutip saja.
+5. Simpan (Ctrl+S), lalu refresh browser (Ctrl+R).
+
+Contoh:
+    nama: "Bububb",
+menjadi:
+    nama: "Sayangku",
+
+Jika ingin menambahkan baris surat, tambahkan elemen teks baru pada
+array surat.isi, dengan tanda koma antarparagraf.
+Caption yang kosong (""), tidak akan ditampilkan. Pertahankan caption
+singkat supaya tidak menutupi foto. Pertahankan nomor id foto, karena
+menentukan file gambar yang dirujuk. Video sesuai urutan v3, v1, v2, v4.
+
+STRUKTUR FILE
+  index.html  : halaman utama
+  texts.js    : SEMUA teks yang bisa kamu edit
+  book.css    : desain dan animasi
+  book.js     : logika scrapbook, kue, surat dan video
+  music.js    : musik dan chime
+  media/      : 14 foto, 4 video, 4 gambar pratinjau
+  art/        : dekorasi scrapbook dan kue
+  fonts/      : font lokal & lisensi font
+
+Jangan memindahkan satu file saja. File harus tetap dalam folder yang sama.
+Website yang diterbitkan sebelumnya tidak otomatis berubah bila
+kamu mengedit salinan lokal ini. Jika akan di-hosting, unggah hasil
+ekstrak ke hosting pilihanmu setelah mengedit.
+
+Catatan: paket ini menggunakan cadangan source lengkap dari versi
+Sweet 16 yang ditemukan kembali, bukan salinan persis ZIP terakhir.
